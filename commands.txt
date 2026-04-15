@@ -1,0 +1,6 @@
+BORROW "To Kill a Mockingbird"
+BORROW "1984"
+RETURN "To Kill a Mockingbird"
+RETURN "1984"
+SHELVE
+END

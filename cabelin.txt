@@ -1,0 +1,4 @@
+"1984" by George Orwell
+"To Kill a Mockingbird" by Harper Lee
+"Brave New World" by Aldous Huxley
+END
